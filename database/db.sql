@@ -10,8 +10,8 @@ CREATE TABLE book (
 );
 
 -- Use only if root@localhost is denied access
--- ALTER USER 'root'@'localhost' IDENTIFIED BY '';
--- FLUSH PRIVILEGES;
+ALTER USER 'root'@'localhost' IDENTIFIED BY '';
+FLUSH PRIVILEGES;
 
 INSERT INTO book (title, author, quantity, genre)
 VALUES
