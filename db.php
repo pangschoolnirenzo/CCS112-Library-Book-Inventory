@@ -1,8 +1,8 @@
 <?php
 $servername = "localhost";
-$username = "username";
-$password = "password";
-$dbname = "mydb";
+$username = "root";
+$password = "";
+$dbname = "library_book_inventory";
 
 // Create connection
 $conn = new mysqli($servername, $username, $password, $dbname);
