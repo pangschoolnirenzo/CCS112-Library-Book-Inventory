@@ -19,8 +19,8 @@ $result = $conn->query($sql);
 </head>
 
 <body>
-    <?php 
-        
+    <?php
+
     ?>
 
     <header class="page-header">
@@ -38,6 +38,7 @@ $result = $conn->query($sql);
                     <th>Author</th>
                     <th>Genre</th>
                     <th>Quantity</th>
+                    <th>Actions</th>
                 </tr>
             </thead>
             <tbody>
@@ -55,6 +56,10 @@ $result = $conn->query($sql);
                         <td><?= $author ?></td>
                         <td><?= $genre ?></td>
                         <td><?= $quantity ?></td>
+                        <td>
+                            <a href="edit.php?id=<?php echo $id; ?>">Edit</a>
+                            <a href="">Delete</a>   
+                        </td>
                     </tr>
                 <?php endwhile; ?>
             </tbody>
