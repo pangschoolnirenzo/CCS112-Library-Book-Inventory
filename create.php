@@ -102,7 +102,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             </div>
         <?php endif; ?>
 
-        <form method="POST" action="add_book.php" novalidate>
+        <form method="POST" action="" novalidate>
             <label for="title">Title <span class="req">*</span></label>
             <input type="text" id="title" name="title" maxlength="250"
                 value="<?= htmlspecialchars($old["title"]) ?>">
