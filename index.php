@@ -65,7 +65,7 @@ $result = $conn->query($sql);
                         <td><?= $quantity ?></td>
                         <td>
                             <a href="edit.php?id=<?php echo $id; ?>">Edit</a>
-                            <a href="">Delete</a>
+                            <a href="delete.php?id=<?php echo $id; ?>">Delete</a>
                         </td>
                     </tr>
                 <?php endwhile; ?>
