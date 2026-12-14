@@ -24,8 +24,15 @@ $result = $conn->query($sql);
     ?>
 
     <header class="page-header">
-        <h1 class="page-title">Library Book Inventory</h1>
+        <h1>Library Book Inventory</h1>
     </header>
+
+    <?php
+    if ($result->num_rows === 0) {
+        echo "<h1 class='page-title'>No books found in the inventory!</h1>";
+        return;
+    }
+    ?>
 
     <a href="create.php" class="btn-add-book">Add new book</a>
 
@@ -58,7 +65,7 @@ $result = $conn->query($sql);
                         <td><?= $quantity ?></td>
                         <td>
                             <a href="edit.php?id=<?php echo $id; ?>">Edit</a>
-                            <a href="">Delete</a>   
+                            <a href="">Delete</a>
                         </td>
                     </tr>
                 <?php endwhile; ?>
