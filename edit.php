@@ -120,6 +120,10 @@ if (!$bookNotFound && $_SERVER["REQUEST_METHOD"] === "POST") {
 
 <body>
     <div class="card">
+        <div style="display: flex; justify-content: end;">
+            <a class="btn" href="index.php">Home</a>
+        </div>
+
         <h2>Edit Book</h2>
 
         <?php if ($success): ?>
@@ -166,11 +170,12 @@ if (!$bookNotFound && $_SERVER["REQUEST_METHOD"] === "POST") {
                     ?>
                 </select>
 
-                <button type="submit">Update Book</button>
+                <div style="margin-bottom: 12px;"></div>
+                <button type="submit" class="btn btn-add-book">Update Book</button>
+                <a class="btn" href="index.php">Cancel</a>
             </form>
         <?php endif; ?>
 
-        <a class="link" href="index.php">View all books &rarr;</a>
     </div>
 </body>
 

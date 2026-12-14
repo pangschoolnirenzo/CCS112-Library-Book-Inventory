@@ -70,12 +70,6 @@ if ($bookId === false || $bookId <= 0) {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Delete Book</title>
     <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        .delete-details p { margin: 6px 0; }
-        .delete-actions { display: flex; gap: 12px; align-items: center; margin-top: 16px; flex-wrap: wrap; }
-        .btn-danger { background: #c0392b; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-size: 1rem; }
-        .btn-danger:hover { background: #a93226; }
-    </style>
 </head>
 
 <body>
@@ -107,8 +101,9 @@ if ($bookId === false || $bookId <= 0) {
             <!-- POST so it can't be deleted by just opening a link -->
             <form method="POST" action="delete.php" class="delete-actions">
                 <input type="hidden" name="id" value="<?= (int)$book["id"] ?>">
-                <button type="submit" class="btn-danger">Delete</button>
-                <a class="link" href="index.php">Cancel</a>
+
+                <button type="submit" class="btn btn-delete">Delete</button>
+                <a class="btn" href="index.php">Cancel</a>
             </form>
         <?php endif; ?>
     </div>

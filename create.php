@@ -85,6 +85,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 <body>
     <div class="card">
+        <div style="display: flex; justify-content: end;">
+            <a class="btn" href="index.php">Home</a>
+        </div>
         <h2>Add New Book</h2>
 
         <?php if ($success): ?>
@@ -126,10 +129,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <?php endforeach; ?>
             </select>
 
-            <button type="submit">Add Book</button>
+            <div style="margin-bottom: 12px;"></div>
+            <button type="submit" class="btn btn-add-book">Add Book</button>
+            <a type="reset" class="btn" href="index.php">Cancel</a>
         </form>
 
-        <a class="link" href="index.php">View all books &rarr;</a>
     </div>
 </body>
 
