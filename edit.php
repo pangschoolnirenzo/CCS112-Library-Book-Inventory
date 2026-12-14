@@ -54,7 +54,7 @@ if (!$bookNotFound && $_SERVER["REQUEST_METHOD"] === "GET") {
         $old["genre"]    = $book["genre"];
     } else {
         $bookNotFound = true;
-        $errors[] = "Book record not found.";
+        $errors[] = "Book record not found. No Book is registered with Book ID " . $_GET["id"];
     }
 }
 
